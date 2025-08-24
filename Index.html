@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AdCash Reward</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Telegram Web App Script -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AdCash Reward</h1>
+            <p>বিজ্ঞাপন দেখুন এবং আয় করুন</p>
+        </header>
+
+        <main>
+            <div class="card user-info">
+                <h2>আমার প্রোফাইল</h2>
+                <p><strong>ব্যবহারকারী আইডি:</strong> <span id="userId">লোড হচ্ছে...</span></p>
+                <p><strong>মোট আয়:</strong> <span id="balance">0</span> পয়েন্ট</p>
+                <p><strong>আজকের দেখা বিজ্ঞাপন:</strong> <span id="adsToday">0</span></p>
+                <p><strong>মোট দেখা বিজ্ঞাপন:</strong> <span id="totalAds">0</span></p>
+            </div>
+
+            <div class="card actions">
+                <h2>কাজ শুরু করুন</h2>
+                <button id="watchAdBtn">বিজ্ঞাপন দেখুন</button>
+            </div>
+
+            <div class="card referral">
+                <h2>বন্ধুদের রেফার করুন</h2>
+                <p>আপনার বন্ধুদের আমন্ত্রণ জানান এবং বোনাস পান!</p>
+                <input type="text" id="referralLink" readonly>
+                <button id="copyRefLinkBtn">লিঙ্ক কপি করুন</button>
+            </div>
+
+            <div class="card withdraw">
+                <h2>টাকা তুলুন</h2>
+                <p>আপনার পয়েন্ট টাকাতে রূপান্তর করুন।</p>
+                <button id="withdrawBtn">টাকা তুলুন</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 AdCash Reward</p>
+        </footer>
+    </div>
+
+    <!-- Your Monetag Ad Script -->
+    <script src='//libtl.com/sdk.js' data-zone='9764939' data-sdk='show_9764939' async></script>
+    
+    <!-- Main App Logic -->
+    <script src="script.js"></script>
+</body>
+</html>```
+
+#### 📂 `style.css` (ডিজাইন করার জন্য)
+
+এই কোডটি আপনার অ্যাপকে একটি সুন্দর এবং পরিচ্ছন্ন লুক দেবে।
+
+```css
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    margin: 0;
+    color: #1a73e8;
+}
+
+.card {
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #e0e0e0;
+}
+
+.card h2 {
+    margin-top: 0;
+    font-size: 1.2em;
+    color: #333;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+}
+
+p {
+    line-height: 1.6;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    font-size: 1em;
+    font-weight: bold;
+    color: #fff;
+    background-color: #28a745;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+#withdrawBtn {
+    background-color: #dc3545;
+}
+
+#withdrawBtn:hover {
+    background-color: #c82333;
+}
+
+input[type="text"] {
+    width: calc(100% - 22px);
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    background-color: #fff;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9em;
+    color: #777;
+}
